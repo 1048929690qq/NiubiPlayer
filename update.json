@@ -1,10 +1,10 @@
 {
-  "version": "1.2.20",
-  "versionCode": 20,
-  "url": "https://github.com/1048929690qq/PandaTv-Update/releases/download/v1.2.20/Panda-Android-1.2.20.apk",
-  "size": 4135144,
-  "sha256": "df476f6fefe4f72b4c86d4d64b4595ef629a2b838a82243293be02a1f16ea209",
-  "notes": "牛逼播放器 v1.2.20 安卓版",
-  "publishedAt": "2026-12-28T07:01:52Z",
-  "releaseUrl": "https://github.com/1048929690qq/PandaTv-Update/releases/tag/v1.2.20"
+  "version": "1.2.21",
+  "versionCode": 21,
+  "url": "https://github.com/1048929690qq/PandaTv-Update/releases/download/v1.2.21/Panda-Android-1.2.21.apk",
+  "size": 4135479,
+  "sha256": "14967a5f418840262af08563774f6217572b33d326d46fc3f219bd9ad5d940d5",
+  "notes": "牛逼播放器 v1.2.21 安卓版\n\n- 全新竖屏界面与交互，更接近主流影音软件\n- 新增视频下载：播放页右上角一键缓存，支持暂停/继续/重试，离线也能看\n- 内置浏览器支持模拟手机 / 平板 / 电脑\n- 新增软件更新：默认从本更新库检查新版本，自动检查、可自定义更新源、断点续传、可取消、安装权限引导\n- GitHub API 限流或不可用时自动改用 CDN 版本清单检查更新\n- 应用更名为「牛逼播放器」，支持视频平台网页入口与内置脚本",
+  "publishedAt": "2026-12-28T07:07:23Z",
+  "releaseUrl": "https://github.com/1048929690qq/PandaTv-Update/releases/tag/v1.2.21"
 }

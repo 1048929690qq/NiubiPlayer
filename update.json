@@ -1,10 +1,10 @@
 {
-  "version": "1.2.21",
-  "versionCode": 21,
-  "url": "https://github.com/1048929690qq/PandaTv-Update/releases/download/v1.2.21/Panda-Android-1.2.21.apk",
-  "size": 4135714,
-  "sha256": "1dec80f9312d94010b50374023dba63ae51dad8e17bc783f1bba1ab29a577c81",
-  "notes": "牛逼播放器 v1.2.21 安卓版\n\n- 全新竖屏界面与交互，更接近主流影音软件\n- 新增视频下载：播放页右上角一键缓存，支持暂停/继续/重试，离线也能看\n- 内置浏览器支持模拟手机 / 平板 / 电脑\n- 新增软件更新：默认从本更新库检查新版本，自动检查、可自定义更新源、断点续传、可取消、安装权限引导\n- GitHub API 限流或不可用时自动改用 CDN 版本清单检查更新\n- 应用更名为「牛逼播放器」，支持视频平台网页入口与内置脚本",
-  "publishedAt": "2026-12-28T07:07:23Z",
-  "releaseUrl": "https://github.com/1048929690qq/PandaTv-Update/releases/tag/v1.2.21"
+  "version": "1.2.22",
+  "versionCode": 22,
+  "url": "https://github.com/1048929690qq/NiubiPlayer/releases/download/v1.2.22/NiubiPlayer-Android-1.2.22.apk",
+  "size": 4135776,
+  "sha256": "11520986300e002c9ab2b88e4105cc8099e4b63aa2a377523652b30059ba1b9e",
+  "notes": "牛逼播放器 v1.2.22 安卓版\n\n- 更新库更名为「牛逼播放器」：安装包、版本清单与下载地址全部改为牛逼播放器的命名\n- 已装旧版的用户可直接在 App 内检查更新，自动跳到新更新库下载本版本\n- 其他功能与 v1.2.21 相同",
+  "publishedAt": "2026-12-28T07:39:40Z",
+  "releaseUrl": "https://github.com/1048929690qq/NiubiPlayer/releases/tag/v1.2.22"
 }

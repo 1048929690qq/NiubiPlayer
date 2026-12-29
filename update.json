@@ -1,10 +1,10 @@
 {
-  "version": "1.2.24",
-  "versionCode": 24,
-  "url": "https://github.com/1048929690qq/NiubiPlayer/releases/download/v1.2.24/NiubiPlayer-Android-1.2.24.apk",
-  "size": 4138641,
-  "sha256": "373fe4e3d3207171563a246ceef7940027a8f59fd44413f947d87c2be676d0e5",
-  "notes": "牛逼播放器 v1.2.24 安卓版\n\n- 修复网页脚本解析出上一个视频的问题：解析地址补上 URL 编码，带 & 参数的视频页（如腾讯视频 ?cid=…&vid=…）不再被截断成默认集\n- 站内换集/换推荐视频时自动用新地址重新解析；站点原地替换播放器（地址栏不变）时自动刷新页面，不再停留在上一部视频\n- 从返回/后台恢复页面时重建解析 iframe，避免旧视频残留\n- 内置脚本只在它所声明的视频平台运行（读取 @include/@match 主机范围），不再注入解析站和其他无关网站\n- 网页浏览器：点击站内下载链接会提示暂不支持网页内下载；支持网页里的文件选择（上传头像、选文件等）不再无响应\n- 降低内置脚本的轮询频率，减少长页面下的耗电\n- 内置脚本版本升级到 3.5.0",
-  "publishedAt": "2026-12-29T02:57:15Z",
-  "releaseUrl": "https://github.com/1048929690qq/NiubiPlayer/releases/tag/v1.2.24"
+  "version": "1.2.25",
+  "versionCode": 25,
+  "url": "https://github.com/1048929690qq/NiubiPlayer/releases/download/v1.2.25/NiubiPlayer-Android-1.2.25.apk",
+  "size": 4139180,
+  "sha256": "c0923bd35a1a824e48cf5c9e07d1b2f99ac8f95d10e4d3c91222a72554907c87",
+  "notes": "牛逼播放器 v1.2.25 安卓版\n\n- 手机端更新体验：打开设置时若已有待更新版本，或点「检查更新」发现新版本，页面会自动滚动并定位到最新版卡片，高亮提示，无需再手动往下翻\n- 检查更新请求强制不走缓存（Cache-Control: no-cache），避免刚发布的新版本被 CDN 旧清单挡住\n- 其余内容与 v1.2.24 相同",
+  "publishedAt": "2026-12-29T03:06:59Z",
+  "releaseUrl": "https://github.com/1048929690qq/NiubiPlayer/releases/tag/v1.2.25"
 }
